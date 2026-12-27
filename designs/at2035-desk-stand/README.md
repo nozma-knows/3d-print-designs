@@ -8,6 +8,8 @@ The stand and locking nut print together on one plate. The original shock mount 
 
 *The AT2035 in its original shock mount, photographed from three angles. I removed the backgrounds with hand-traced masks. I printed and used this version. I haven’t measured its breaking strength or long-term durability.*
 
+You can also find this design on [Printables](https://www.printables.com/model/1981261-at2035-compact-desk-stand-no-hardware-or-supports) · [Thingiverse](https://www.thingiverse.com/thing:7460781)
+
 ## Check the mount before printing
 
 The stand has a **5/8″-27** stud. [Audio-Technica lists a 3/8″-16 reducer with the AT2035](https://docs.audio-technica.com/us/at2035_submit.pdf#page=2). If the socket looks much smaller than the stud, check for that insert first.

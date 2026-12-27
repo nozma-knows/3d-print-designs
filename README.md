@@ -10,7 +10,7 @@ I wanted a small footprint and a stronger post after my previous stand broke. Th
 
 **Printed and used with an AT2035** · 84 × 112 mm foot · 190 mm tall · about 254 g of PETG
 
-[Print and assembly guide](designs/at2035-desk-stand/) · [Download the stand ZIP](https://github.com/nozma-knows/3d-print-designs/releases/download/at2035-v1.0.0/AT2035-desk-stand-v1.0.0.zip) · [P1S project](https://github.com/nozma-knows/3d-print-designs/releases/download/at2035-v1.0.0/AT2035-190mm-254g-P1S.3mf)
+[Printables](https://www.printables.com/model/1981261-at2035-compact-desk-stand-no-hardware-or-supports) · [Thingiverse](https://www.thingiverse.com/thing:7460781) · [Print and assembly guide](designs/at2035-desk-stand/) · [Download the stand ZIP](https://github.com/nozma-knows/3d-print-designs/releases/download/at2035-v1.0.0/AT2035-desk-stand-v1.0.0.zip) · [P1S project](https://github.com/nozma-knows/3d-print-designs/releases/download/at2035-v1.0.0/AT2035-190mm-254g-P1S.3mf)
 
 ## Sharing and remixes
 
