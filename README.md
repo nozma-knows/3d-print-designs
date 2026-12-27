@@ -1,16 +1,16 @@
-# 3D print designs
+# 3D Print Designs
 
-My printable designs, with the files and settings I used to make them. Each project has its own folder under [designs](designs/).
+A collection of my 3D printing projects. Each design has its own folder with the files, photos, and notes from the build.
 
-## [AT2035 desk stand](designs/at2035-desk-stand/)
+**[Browse all designs](designs/)** · [Download releases](https://github.com/nozma-knows/3d-print-designs/releases)
 
-<a href="designs/at2035-desk-stand/"><img src="designs/at2035-desk-stand/images/AT2035-side.png" width="300" alt="AT2035 in its original shock mount on the printed desk stand"></a>
+## Find the right files
 
-I wanted a small footprint and a stronger post after my previous stand broke. This stand leaves the angle adjustment to the original shock mount. The post and base print in one piece, with a locking nut beside them on the same plate.
+Open a design folder and start with its README for dimensions, materials, print settings, and assembly instructions.
 
-**Printed and used with an AT2035** · 84 × 112 mm foot · 190 mm tall · about 254 g of PETG
-
-[Printables](https://www.printables.com/model/1981261-at2035-compact-desk-stand-no-hardware-or-supports) · [Thingiverse](https://www.thingiverse.com/thing:7460781) · [Print and assembly guide](designs/at2035-desk-stand/) · [Download the stand ZIP](https://github.com/nozma-knows/3d-print-designs/releases/download/at2035-v1.0.0/AT2035-desk-stand-v1.0.0.zip) · [P1S project](https://github.com/nozma-knows/3d-print-designs/releases/download/at2035-v1.0.0/AT2035-190mm-254g-P1S.3mf)
+- **`print/`** contains STL files for slicing and, when available, 3MF projects with saved settings.
+- **`images/`** contains photos and renders of the design.
+- **`source/`** contains editable design files or scripts when available.
 
 ## Sharing and remixes
 

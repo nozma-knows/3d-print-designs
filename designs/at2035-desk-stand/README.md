@@ -1,6 +1,10 @@
+[← All designs](../)
+
 # Compact desk stand for the Audio-Technica AT2035
 
-The stand and locking nut print together on one plate. The original shock mount holds the mic and sets its tilt. The nut lets you point the mount over the foot without leaving the threads loose. No added screws, inserts, glue or ballast.
+After my previous stand broke, I wanted a stronger post that still fit on a small desk. The post and base print as one piece, with a separate locking nut on the same plate.
+
+The original shock mount holds the mic and sets its tilt. The nut lets you point the mount over the foot without leaving the threads loose. No added screws, inserts, glue or ballast.
 
 **[Download the P1S project](https://github.com/nozma-knows/3d-print-designs/releases/download/at2035-v1.0.0/AT2035-190mm-254g-P1S.3mf)** · [Complete stand ZIP](https://github.com/nozma-knows/3d-print-designs/releases/download/at2035-v1.0.0/AT2035-desk-stand-v1.0.0.zip) · [Stand STL](print/Stand-190mm.stl) · [Nut STL](print/Locknut.stl)
 
