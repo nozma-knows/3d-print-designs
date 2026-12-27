@@ -4,9 +4,9 @@ The stand and locking nut print together on one plate. The original shock mount 
 
 **[Download the P1S project](https://github.com/nozma-knows/3d-print-designs/releases/download/at2035-v1.0.0/AT2035-190mm-254g-P1S.3mf)** · [Complete stand ZIP](https://github.com/nozma-knows/3d-print-designs/releases/download/at2035-v1.0.0/AT2035-desk-stand-v1.0.0.zip) · [Stand STL](print/Stand-190mm.stl) · [Nut STL](print/Locknut.stl)
 
-<img src="images/Stand.png" width="46%" alt="Assembled stand with the locknut seated below the stud"> <img src="images/As-printed.png" width="46%" alt="Separate upright stand and locknut in print orientation">
+<img src="images/AT2035-front.png" width="32%" alt="Front view with the microphone tilted back"> <img src="images/AT2035-angle.png" width="32%" alt="Three-quarter view showing the hinge and XLR connector"> <img src="images/AT2035-side.png" width="32%" alt="Side view showing clearance between the cable and post">
 
-*Model renders showing the assembled stand and the two printed parts. I printed this version and used it with my AT2035. I haven’t measured its breaking strength or long-term durability.*
+*The AT2035 in its original shock mount, seen in three AI-edited photos of my print. Background removal also changed small details such as the cable path. I printed and used this version. I haven’t measured its breaking strength or long-term durability.*
 
 ## Check the mount before printing
 
@@ -17,6 +17,10 @@ With the mic out, look for a separate metal ring with two opposing slots. Hold t
 The foot occupies **84 × 112 mm**. Allow **141 mm** of depth for the rear brace. Height is **190 mm** including the 17.5 mm stud. The 8 mm nut leaves up to 9.5 mm for the mount.
 
 ## Print
+
+<img src="images/Stand.png" width="46%" alt="Assembled stand with the locknut seated below the stud"> <img src="images/As-printed.png" width="46%" alt="Separate upright stand and locknut in print orientation">
+
+*Renders of the stand with the locking nut installed and the two parts as they sit on the plate.*
 
 Open [the 3MF](print/AT2035-190mm-254g-P1S.3mf) as a project in Bambu Studio to keep the height ranges and nut settings. Select your actual plate and filament, then slice and preview both parts. The P1S estimate with a 0.4 mm nozzle is **254 g of PETG and 9 h 24 min**.
 
