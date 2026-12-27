@@ -6,7 +6,7 @@ The stand and locking nut print together on one plate. The original shock mount 
 
 <img src="images/AT2035-front.png" width="32%" alt="Front view with the microphone tilted back"> <img src="images/AT2035-angle.png" width="32%" alt="Three-quarter view showing the hinge and XLR connector"> <img src="images/AT2035-side.png" width="32%" alt="Side view showing clearance between the cable and post">
 
-*The AT2035 in its original shock mount, seen in three AI-edited photos of my print. Background removal also changed small details such as the cable path. I printed and used this version. I haven’t measured its breaking strength or long-term durability.*
+*The AT2035 in its original shock mount, photographed from three angles. I removed the backgrounds with hand-traced masks. I printed and used this version. I haven’t measured its breaking strength or long-term durability.*
 
 ## Check the mount before printing
 

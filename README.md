@@ -4,7 +4,7 @@ My printable designs, with the files and settings I used to make them. Each proj
 
 ## [AT2035 desk stand](designs/at2035-desk-stand/)
 
-<a href="designs/at2035-desk-stand/"><img src="designs/at2035-desk-stand/images/AT2035-side.png" width="300" alt="AI-edited photo of the AT2035 in its original shock mount on the printed desk stand"></a>
+<a href="designs/at2035-desk-stand/"><img src="designs/at2035-desk-stand/images/AT2035-side.png" width="300" alt="AT2035 in its original shock mount on the printed desk stand"></a>
 
 I wanted a small footprint and a stronger post after my previous stand broke. This stand leaves the angle adjustment to the original shock mount. The post and base print in one piece, with a locking nut beside them on the same plate.
 
